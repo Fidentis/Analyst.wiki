@@ -1,6 +1,6 @@
 ## FIDENTIS Changelog
 
-### v. 13.2_13b (18th October 2017)
+### v. 1.32_13b (18th October 2017)
 **New Functionality**
 
 * User can now change the number of the depth maps used in 2D to 3D module
@@ -26,7 +26,7 @@
 * Landmark visualization after the Procrustes Analysis now works even when some of the previously required landmarks are missing
 
 ***
-### v. 13.2_12b (3rd July 2017) 
+### v. 1.32_12b (3rd July 2017) 
 
 **New Functionality**
 
